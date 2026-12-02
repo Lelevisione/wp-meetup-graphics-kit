@@ -16,6 +16,7 @@
   <a href="#-template-canva">Template Canva</a> ·
   <a href="#-come-scaricare-il-kit">Scarica</a> ·
   <a href="#-come-modificare-i-template">Modifica</a> ·
+  <a href="#-come-cambiare-i-colori-su-canva">Colori</a> ·
   <a href="#-licenza">Licenza</a> ·
   <a href="#-come-contribuire">Contribuisci</a> ·
   <a href="README.en.md">🇬🇧 English</a>
@@ -56,7 +57,7 @@ wp-meetup-graphics-kit/
 | `template-affinity/` | File sorgente dei template | AF (Affinity 3) |
 | `anteprime/` | Un'immagine per ogni template | PNG |
 | `assets/wapuus/` | Wapuu e varianti | SVG, PNG |
-| `assets/gradienti/` | Sfondi sfumati: il giallo in tre formati (verticale, orizzontale, panoramico) e altri nove colori in orizzontale | JPG, PNG |
+| `assets/gradienti/` | Sfondi sfumati: il giallo in tre formati (verticale, orizzontale, panoramico) e altri dieci colori in orizzontale | JPG, PNG |
 | `assets/forme/` | Nuvole, fiore e cerchi sfumati, box sponsor, cornici per le foto | PNG con trasparenza, SVG |
 | `assets/font/` | Font open source, ognuno con la sua licenza | TTF, OTF |
 
@@ -137,11 +138,30 @@ git clone https://github.com/Lelevisione/wp-meetup-graphics-kit.git
 
 ## 🔧 Come modificare i template
 
-**Con Canva.** Apri il link del template dalle tabelle qui sopra. Canva ti propone di usare il modello e crea una copia nel tuo account: da lì cambi testi, foto e colori senza toccare l'originale.
+**Con Canva.** Apri il link del template dalle tabelle qui sopra. Canva ti propone di usare il modello e crea una copia nel tuo account: da lì cambi testi, foto e colori senza toccare l'originale. Per i colori trovi i passaggi [qui sotto](#-come-cambiare-i-colori-su-canva).
 
 **Con Affinity.** Scarica il kit e apri il file che ti serve dalla cartella `template-affinity/`: sono file `.af` di Affinity 3, con testi, forme e immagini modificabili. Prima installa Montserrat, che trovi in `assets/font/montserrat/`, così Affinity non lo sostituisce con un altro font.
 
 Ogni template ha lo stesso nome in `pdf/`, `template-affinity/` e `anteprime/`. Se ti piace `promemoria_post-4x5.pdf`, il sorgente Affinity si chiama allo stesso modo.
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## 🌈 Come cambiare i colori su Canva
+
+Su Canva puoi ricolorare tutti gli elementi dei template dalla barra degli strumenti, comprese le nuvole, il fiore e le altre forme sfumate.
+
+<p align="center">
+  <img src="assets/canva-colori.gif" alt="Animazione su Canva: con il fiore sfumato della locandina selezionato, il primo pallino colorato della barra degli strumenti apre il pannello Colore e il fiore diventa blu, arancione, giallo e infine bianco" width="100%">
+</p>
+
+1. Clicca l'elemento che vuoi cambiare.
+2. Nella barra degli strumenti in alto compare un pallino per ogni colore dell'elemento. Le forme sfumate ne hanno due, uno per ciascun colore della sfumatura. Nei testi il pulsante è la **A** con la barra colorata sotto.
+3. Clicca il pallino del colore da cambiare: a sinistra si apre il pannello **Colore**.
+4. Scegli il nuovo colore e l'elemento cambia subito. In **Colori in questo progetto** trovi quelli già usati nel template, e con il contagocce puoi prendere un colore da un altro punto del design.
+
+Per un colore preciso, come quello del logo del tuo meetup, scrivi il codice esadecimale nella barra di ricerca del pannello (per esempio `#FDD000`) oppure clicca il pallino arcobaleno, **Aggiungi un nuovo colore**. Se vuoi sostituire un colore ovunque in un colpo solo, nel pannello seleziona **Pagina corrente** o **Tutte le pagine**.
+
+Se scurisci lo sfondo, controlla che i testi si leggano ancora bene: spesso basta passarli al bianco.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -193,6 +213,10 @@ Autori e fonti vengono dall'elenco ufficiale [wapuu-api](https://github.com/jawo
 ### Freccia del carosello
 
 Il carosello contiene una freccia decorativa presa dalla libreria di Canva. La freccia è esclusa dal kit: non la trovi in `assets/` e la licenza CC BY non la copre.
+
+### Interfaccia di Canva
+
+L'animazione `assets/canva-colori.gif` è una registrazione dello schermo dell'editor di Canva. L'interfaccia appartiene a Canva e la licenza CC BY non la copre.
 
 ### Marchi
 

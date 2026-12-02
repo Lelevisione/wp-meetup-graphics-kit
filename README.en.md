@@ -16,6 +16,7 @@
   <a href="#-canva-templates">Canva templates</a> ·
   <a href="#-how-to-download-the-kit">Download</a> ·
   <a href="#-how-to-edit-the-templates">Edit</a> ·
+  <a href="#-how-to-change-colors-in-canva">Colors</a> ·
   <a href="#-license">License</a> ·
   <a href="#-how-to-contribute">Contribute</a> ·
   <a href="README.md">🇮🇹 Italiano</a>
@@ -58,7 +59,7 @@ wp-meetup-graphics-kit/
 | `template-affinity/` | Template source files | AF (Affinity 3) |
 | `anteprime/` | One preview image per template | PNG |
 | `assets/wapuus/` | Wapuus and variations | SVG, PNG |
-| `assets/gradienti/` | Soft gradient backgrounds: yellow in three formats (portrait, landscape, panoramic) and nine more colors in landscape | JPG, PNG |
+| `assets/gradienti/` | Soft gradient backgrounds: yellow in three formats (portrait, landscape, panoramic) and ten more colors in landscape | JPG, PNG |
 | `assets/forme/` | Gradient clouds, flower and circles, sponsor boxes, photo frames | PNG with transparency, SVG |
 | `assets/font/` | Open source fonts, each with its own license | TTF, OTF |
 
@@ -139,11 +140,32 @@ git clone https://github.com/Lelevisione/wp-meetup-graphics-kit.git
 
 ## 🔧 How to edit the templates
 
-**With Canva.** Open the template link from the tables above. Canva asks you to use the template and creates a copy in your account, so you can change text, photos and colors and the original stays as it is.
+**With Canva.** Open the template link from the tables above. Canva asks you to use the template and creates a copy in your account, so you can change text, photos and colors and the original stays as it is. The steps for colors are [below](#-how-to-change-colors-in-canva).
 
 **With Affinity.** Download the kit and open the file you need from the `template-affinity/` folder: they're Affinity 3 `.af` files, with editable text, shapes and images. Install Montserrat first, which you'll find in `assets/font/montserrat/`, so Affinity doesn't replace it with another font.
 
 Each template has the same name in `pdf/`, `template-affinity/` and `anteprime/`. If you like `promemoria_post-4x5.pdf`, the Affinity source has the same name.
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## 🌈 How to change colors in Canva
+
+In Canva you can recolor every element of the templates from the toolbar, including the clouds, the flower and the other gradient shapes.
+
+<p align="center">
+  <img src="assets/canva-colori.gif" alt="Animation in Canva: with the poster's gradient flower selected, the first color circle on the toolbar opens the Color panel and the flower turns blue, orange, yellow and finally white" width="100%">
+</p>
+
+The animation shows Canva in Italian. In English the buttons are in the same places.
+
+1. Click the element you want to change.
+2. The toolbar at the top shows a circle for each color in the element. Gradient shapes have two, one for each color of the gradient. For text, the button is the **A** with a colored bar under it.
+3. Click the circle of the color you want to change, and the **Color** panel opens on the left.
+4. Pick the new color and the element changes right away. **Document colors** lists the ones already used in the template, and the eyedropper picks up a color from another part of the design.
+
+For an exact color, like the one in your meetup's logo, type its hex code in the panel's search bar (for example `#FDD000`) or click the rainbow circle, **Add a new color**. To replace a color everywhere at once, select **Current page** or **All pages** in the panel.
+
+If you make the background darker, check that the text is still easy to read: switching it to white often does the trick.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -195,6 +217,10 @@ Designers and sources come from the official [wapuu-api](https://github.com/jawo
 ### Carousel arrow
 
 The carousel contains a decorative arrow from the Canva library. The arrow is left out of the kit: you won't find it in `assets/` and CC BY doesn't cover it.
+
+### Canva interface
+
+The animation `assets/canva-colori.gif` is a screen recording of the Canva editor. The interface belongs to Canva and the CC BY license doesn't cover it.
 
 ### Trademarks
 
